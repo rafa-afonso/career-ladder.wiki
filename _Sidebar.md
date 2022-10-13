@@ -1,7 +1,11 @@
 ## Estudos de Kotlin
 
 - [[Dicas]]
-- [[Material teórico]]
+- <details>
+  <summary>Materiais gerais</summary>
+  
+  - [[Material de exemplo]]
+</details>
 
 ## Projeto
 
