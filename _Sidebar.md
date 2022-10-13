@@ -6,4 +6,13 @@
 ## Projeto
 
 - [[Sobre o projeto]]
-- [[Definições]]
+- [[Definições]] 
+
+
+<details>
+  <summary>Estudos de Kotlin</summary>
+  
+  - [[Dicas]]
+  - [[Material teórico]]
+  
+</details>
