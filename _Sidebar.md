@@ -1,3 +1,8 @@
+## Projeto
+
+- [[Sobre o projeto]]
+- [[Definições]]
+
 ## Estudos de Kotlin
 
 - [[Dicas]]
@@ -9,8 +14,3 @@
   - [[Material de exemplo]]
   - [[Material de exemplo]]
 </details>
-
-## Projeto
-
-- [[Sobre o projeto]]
-- [[Definições]]
