@@ -10,7 +10,4 @@
   <summary>Materiais gerais</summary>
   
   - [[Material de exemplo]]
-  - [[Material de exemplo]]
-  - [[Material de exemplo]]
-  - [[Material de exemplo]]
 </details>
